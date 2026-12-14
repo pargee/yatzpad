@@ -1,0 +1,14 @@
+# Xcode / build
+DerivedData/
+build/
+*.xcuserstate
+*.xcuserdatad/
+
+# xcodegen output — regenerate with `xcodegen generate` from project.yml
+YatzPad.xcodeproj/
+
+# macOS
+.DS_Store
+
+# tooling
+.claude/
